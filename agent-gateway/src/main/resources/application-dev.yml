@@ -1,0 +1,47 @@
+spring:
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+      routes:
+        - id: agent-auth
+          uri: lb://agent-auth
+          predicates:
+            - Path=/api/auth/**
+        - id: agent-system
+          uri: lb://agent-system
+          predicates:
+            - Path=/api/system/**
+        - id: agent-conversation
+          uri: lb://agent-conversation
+          predicates:
+            - Path=/api/conversation/**
+        - id: agent-agent
+          uri: lb://agent-agent
+          predicates:
+            - Path=/api/agent/**
+        - id: agent-workflow
+          uri: lb://agent-workflow
+          predicates:
+            - Path=/api/workflow/**
+        - id: agent-knowledge
+          uri: lb://agent-knowledge
+          predicates:
+            - Path=/api/knowledge/**
+        - id: agent-tool
+          uri: lb://agent-tool
+          predicates:
+            - Path=/api/tool/**
+        - id: agent-file
+          uri: lb://agent-file
+          predicates:
+            - Path=/api/file/**
+        - id: agent-model
+          uri: lb://agent-model
+          predicates:
+            - Path=/api/model/**
+        - id: agent-monitor
+          uri: lb://agent-monitor
+          predicates:
+            - Path=/api/monitor/**

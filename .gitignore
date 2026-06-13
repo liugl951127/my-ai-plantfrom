@@ -1,0 +1,58 @@
+# Compiled output
+target/
+build/
+out/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+.pnpm-store/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Spring
+HELP.md
+application-*.yml
+!application.yml
+!application-dev.yml
+
+# OS workspace noise
+.mavis/
+*.iml
+
+# IDE metadata
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/

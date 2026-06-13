@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: my-ai-plantfrom-common
+  profiles:
+    active: dev
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    default-property-inclusion: non_null
+
+server:
+  port: 9000
+
+logging:
+  level:
+    com.agent.platform: INFO
+  pattern:
+    console: "%clr(%d{HH:mm:ss.SSS}){blue} %clr(%-5p) %clr([%t]){yellow} %clr(%-40.40logger{39}){cyan} : %m%n"
